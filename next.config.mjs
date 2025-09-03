@@ -1,8 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  experimental: {
-    appDir: true,
-  },
+  // Remove appDir experimental flag as it's now standard in Next.js 15
   images: {
     domains: ['localhost', 'res.cloudinary.com', 'api.farcaster.xyz'],
   },
@@ -18,3 +16,4 @@ const nextConfig = {
 };
 
 export default nextConfig;
+
