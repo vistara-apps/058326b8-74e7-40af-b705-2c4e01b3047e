@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-purple-dark via-purple-mid to-purple-light min-h-screen;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
+}
+
+@layer components {
+  .frame-container {
+    @apply w-full p-lg bg-surface rounded-lg shadow-card animate-fade-in;
+  }
+  
+  .event-card {
+    @apply bg-gradient-to-br from-purple-mid/80 to-purple-light/60 backdrop-blur-sm rounded-lg p-lg shadow-card border border-white/10 animate-slide-up;
+  }
+  
+  .event-card.compact {
+    @apply p-md;
+  }
+  
+  .task-item {
+    @apply flex items-center justify-between p-md bg-white/5 rounded-md border border-white/10 backdrop-blur-sm;
+  }
+  
+  .guest-list-item {
+    @apply flex items-center justify-between p-md bg-white/5 rounded-md border border-white/10 backdrop-blur-sm;
+  }
+  
+  .primary-button {
+    @apply bg-accent text-white px-lg py-md rounded-md font-semibold transition-all duration-200 hover:bg-accent/90 hover:scale-105;
+  }
+  
+  .primary-button.frame-action {
+    @apply w-full;
+  }
+  
+  .add-icon-button {
+    @apply w-10 h-10 bg-accent/20 text-accent rounded-md flex items-center justify-center transition-all duration-200 hover:bg-accent/30 hover:scale-105;
+  }
+  
+  .add-icon-button.card {
+    @apply w-8 h-8;
+  }
+  
+  .status-badge {
+    @apply px-2 py-1 rounded-sm text-xs font-medium;
+  }
+  
+  .status-badge.todo {
+    @apply bg-yellow-500/20 text-yellow-300;
+  }
+  
+  .status-badge.in-progress {
+    @apply bg-blue-500/20 text-blue-300;
+  }
+  
+  .status-badge.completed {
+    @apply bg-green-500/20 text-green-300;
+  }
+  
+  .rsvp-status.yes {
+    @apply text-green-400;
+  }
+  
+  .rsvp-status.no {
+    @apply text-red-400;
+  }
+  
+  .rsvp-status.maybe {
+    @apply text-yellow-400;
+  }
+  
+  .rsvp-status.pending {
+    @apply text-gray-400;
+  }
+}
