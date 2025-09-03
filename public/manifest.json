@@ -1,0 +1,14 @@
+{
+  "name": "EventFlow",
+  "description": "EventFlow is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://058326b8-74e7-40af-b705-2c4e01b3047e.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "EventFlow",
+      "description": "EventFlow is a Base Mini App built with Zara.",
+      "url": "https://058326b8-74e7-40af-b705-2c4e01b3047e.vistara.dev",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

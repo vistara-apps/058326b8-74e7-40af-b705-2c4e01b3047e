@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "EventFlow",
+    "subtitle": "Built with Zara",
+    "description": "EventFlow is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://058326b874e740afb7052c4e01b3047e-sppr-6tax5ur29-vistara.vercel.app",
+    "splashImageUrl": "https://058326b874e740afb7052c4e01b3047e-sppr-6tax5ur29-vistara.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://058326b874e740afb7052c4e01b3047e-sppr-6tax5ur29-vistara.vercel.app/image.png",
+    "tagline": "EventFlow",
+    "screenshotUrls": [
+      "https://058326b874e740afb7052c4e01b3047e-sppr-6tax5ur29-vistara.vercel.app/screenshot.png",
+      "https://058326b874e740afb7052c4e01b3047e-sppr-6tax5ur29-vistara.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://058326b874e740afb7052c4e01b3047e-sppr-6tax5ur29-vistara.vercel.app/api/webhook"
+  }
+}
